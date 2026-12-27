@@ -11,10 +11,10 @@ int main(void){
         return 1;
     }
     switch (op){
-        cas '+':printf("= %.2f\n", addition(a,b));break;
-        cas '-':printf("= %.2f\n", soustraction(a,b));break;
-        cas '*':printf("= %.2f\n", multiplication(a,b));break;
-        cas '/':
+        case '+':printf("= %.2f\n", addition(a,b));break;
+        case '-':printf("= %.2f\n", soustraction(a,b));break;
+        case '*':printf("= %.2f\n", multiplication(a,b));break;
+        case '/':
          if(b==0)printf("Erreur : division par zero \n");
          else printf("= %.2f\n", division(a,b));break;
         default : printf("Operation invalide \n");
